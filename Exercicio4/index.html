@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Ops!</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #ff9966, #ff5e62);
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 700px;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 120px;
+            margin: 0;
+        }
+
+        h2 {
+            font-size: 35px;
+            margin-top: 0;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        .emoji {
+            font-size: 80px;
+            animation: girar 2s infinite linear;
+        }
+
+        @keyframes girar {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: white;
+            color: #ff5e62;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        a:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="emoji">🦖</div>
+
+        <h1>404</h1>
+
+        <h2>Você encontrou um dinossauro perdido!</h2>
+
+        <p>
+            A página que você procura desapareceu há milhões de anos...
+            provavelmente junto com os dinossauros.
+        </p>
+
+        <p>
+            Ou talvez você tenha digitado o endereço errado. 😅
+        </p>
+
+        <a href="/">🏠 Voltar para a página inicial</a>
+    </div>
+
+</body>
+</html>
